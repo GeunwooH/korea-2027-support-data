@@ -2,15 +2,15 @@
 
 <!-- mcp-name: io.github.GeunwooH/korea-2027-support-data -->
 
-A small MCP server (stdio, Node 18+, no dependencies) that lets an AI agent look at three Korean public-support datasets before deciding whether to buy the full file.
+A small MCP server (stdio, Node 18+, no dependencies) that lets an AI agent look at four Korean public datasets (support programs, startup deadlines, youth policies, 2027 payroll rates) before deciding whether to buy the full file.
 
 | Tool | What it returns |
 | --- | --- |
 | `list_datasets` | Every dataset with row count, columns, formats, source portal, data date, license, free sample URLs and the WURK product link |
-| `get_sample` | The 12-15 free sample rows of one dataset as JSON, with an optional keyword filter (`"housing"`, `"창업"`) |
+| `get_sample` | The free sample rows (5-15) of one dataset as JSON, with an optional keyword filter (`"housing"`, `"창업"`) |
 | `how_to_buy` | The live WURK price and the account-less x402 purchase request for the full file. The server never pays or signs anything. |
 
-Dataset ids: `support-programs-en`, `support-programs-ko`, `startup-deadlines-en`, `startup-deadlines-ko`, `youth-policies-en`, `youth-policies-ko`.
+Dataset ids: `support-programs-en`, `support-programs-ko`, `startup-deadlines-en`, `startup-deadlines-ko`, `youth-policies-en`, `youth-policies-ko`, `payroll-rates-2027` (2027 minimum wage and 4대보험 rates with status and official links).
 
 ## Install
 
