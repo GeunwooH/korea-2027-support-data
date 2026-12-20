@@ -58,6 +58,7 @@ AI agents can buy without a WURK account through x402: `POST https://api.wurk.fu
 
 - Notices and policies come from the public listings of the portals above. Titles, agencies, dates and links are copied as published; English titles and summaries are machine-translated, with the Korean original kept in its own column.
 - Every link kept in the full versions was checked on 2026-12-20 and returned HTTP 200. Dead original-source links were replaced with the notice's bizinfo.go.kr page or left out.
+- The payroll-rate table takes every value from a government page (MOEL, MOHW, NPS, law.go.kr) and marks whether it is fixed, decided by a committee with the decree pending, or only a draft. Values still in draft (employment-insurance 2.0%, 2027 industrial-accident rates) are checked daily and updated once final.
 - This is an independent compilation, not an official government publication.
 
 ## License
