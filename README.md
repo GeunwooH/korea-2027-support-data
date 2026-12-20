@@ -1,12 +1,13 @@
-# Korea 2027 support programs, startup deadlines and youth policies (free samples)
+# Korea 2027 support programs, startup deadlines, youth policies and payroll rates (free samples)
 
-Free sample rows from three spreadsheets compiled from official Korean government portals, in Korean and English. Each row keeps the official notice link so you can check it at the source.
+Free sample rows from four spreadsheets compiled from official Korean government portals, in Korean and English. Each row keeps the official notice link so you can check it at the source.
 
 | Dataset | Source portal | Full version | Free sample here |
 | --- | --- | --- | --- |
 | 2027 government and local-government support programs | [bizinfo.go.kr](https://www.bizinfo.go.kr) (기업마당) | 139 notices, sorted by deadline | 12 rows, Korean + English |
 | Startup-support deadline calendar | [k-startup.go.kr](https://www.k-startup.go.kr) + bizinfo.go.kr | 103 open notices, `.ics` with 3-day reminders | 15 rows + a 5-event `.ics` |
 | Youth (청년) support policies | [youthcenter.go.kr](https://www.youthcenter.go.kr) (온통청년) | 720 policies (Korean), 255 (English) | 15 rows, Korean + English |
+| 2027 minimum wage and social-insurance (4대보험) rates | moel.go.kr, mohw.go.kr, nps.or.kr, law.go.kr | 15 rate items with 2026 vs 2027, status and official link; 28 industrial-accident industry rates; payroll examples | 5 rows |
 
 All sample rows were collected on 2026-12-20. Deadlines change: always confirm on the official notice page before applying.
 
@@ -21,6 +22,7 @@ samples/
   startup-deadlines-sample-5events.ics   5 events  import into Google / Apple / Outlook Calendar
   youth-policies-ko-sample.csv          15 rows  청년정책 (한국어)
   youth-policies-en-sample.csv          15 rows  same policies, English
+  payroll-rates-sample.csv               5 rows  2027 최저임금·국민연금 요율 (Korean + English labels)
 ```
 
 CSV files are UTF-8 with a BOM, so Excel opens Korean text correctly.
@@ -43,6 +45,7 @@ The full spreadsheets (Excel with a how-to sheet and filters, plus CSV) are sold
 - Startup-support deadline calendar, English, 103 notices (.ics + Excel): https://wurk.fun/store/1ee2b314-f287-4018-845e-737cf2b73bec
 - Youth policies, Korean, 720 policies: https://wurk.fun/store/45fafa24-61cf-44f3-9909-0c40120829ad
 - Youth policies, English, 255 policies: https://wurk.fun/store/7542d842-b9be-43e0-aab2-95a9ada3bc7d
+- 2027 minimum wage + 4대보험 payroll rates (15 items, status and official links): https://wurk.fun/store/cce48ba0-827b-4f7d-90d2-c81ebacf0192
 
 ## For AI agents
 

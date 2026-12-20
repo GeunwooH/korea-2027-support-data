@@ -1,6 +1,6 @@
 {
  "name": "korea-2027-support-data",
- "description": "Korea 2027 government support programs, startup-support deadlines and youth (청년) policies, compiled from official portals. Free sample rows here; full files sold on WURK with account-less x402 USDC checkout for AI agents.",
+ "description": "Korea 2027 government support programs, startup-support deadlines, youth (청년) policies and minimum wage / social-insurance (4대보험) payroll rates, compiled from official sources. Free sample rows here; full files sold on WURK with account-less x402 USDC checkout for AI agents.",
  "updated": "2026-12-20",
  "seller": "https://wurk.fun",
  "purchase": {
@@ -245,6 +245,39 @@
    ],
    "buyUrl": "https://wurk.fun/store/acb1865b-2333-4bcd-9422-bc46c6be0845",
    "productApi": "https://api.wurk.fun/store/products/acb1865b-2333-4bcd-9422-bc46c6be0845"
+  },
+  {
+   "productId": "cce48ba0-827b-4f7d-90d2-c81ebacf0192",
+   "dataset": "payroll-rates-2027",
+   "language": "ko+en",
+   "formats": [
+    "xlsx",
+    "csv"
+   ],
+   "rows": 15,
+   "calendarEvents": null,
+   "columns": [
+    "구분",
+    "Category",
+    "항목",
+    "Item",
+    "2026년",
+    "2027년",
+    "변동",
+    "부담 구분",
+    "확정 상태",
+    "Status",
+    "근거",
+    "출처 링크"
+   ],
+   "source": "moel.go.kr (고용노동부), mohw.go.kr (보건복지부), nps.or.kr (국민연금공단), law.go.kr (국가법령정보센터), korea.kr",
+   "dataAsOf": "2026-12-20",
+   "license": "Buyer may use the full file for personal and commercial work, including AI/RAG grounding and internal tools; do not resell or republish the full file as-is. Free samples: CC BY 4.0.",
+   "sampleUrls": [
+    "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/payroll-rates-sample.csv"
+   ],
+   "buyUrl": "https://wurk.fun/store/cce48ba0-827b-4f7d-90d2-c81ebacf0192",
+   "productApi": "https://api.wurk.fun/store/products/cce48ba0-827b-4f7d-90d2-c81ebacf0192"
   }
  ]
 }

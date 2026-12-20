@@ -4,7 +4,7 @@
 'use strict';
 
 const BASE = 'https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/';
-const VERSION = '1.0.1';
+const VERSION = '1.1.0';
 let catalogCache = null;
 
 async function getText(url) {
@@ -56,14 +56,14 @@ async function findDataset(name) {
 
 const DATASET_ARG = {
   type: 'string',
-  enum: ['support-programs-en', 'support-programs-ko', 'startup-deadlines-en', 'startup-deadlines-ko', 'youth-policies-en', 'youth-policies-ko'],
-  description: 'Dataset id. -en = English with Korean original kept, -ko = Korean.',
+  enum: ['support-programs-en', 'support-programs-ko', 'startup-deadlines-en', 'startup-deadlines-ko', 'youth-policies-en', 'youth-policies-ko', 'payroll-rates-2027'],
+  description: 'Dataset id. -en = English with Korean original kept, -ko = Korean; payroll-rates-2027 = 2027 minimum wage and 4대보험 rates (Korean + English labels).',
 };
 
 const TOOLS = [
   {
     name: 'list_datasets',
-    description: 'List the Korea 2027 support datasets: row counts, columns, formats, source portal, data date, license, free sample URLs and the WURK product that sells the full file.',
+    description: 'List the Korea 2027 datasets (support programs, startup deadlines, youth policies, payroll rates): row counts, columns, formats, source portal, data date, license, free sample URLs and the WURK product that sells the full file.',
     inputSchema: { type: 'object', properties: {}, additionalProperties: false },
   },
   {

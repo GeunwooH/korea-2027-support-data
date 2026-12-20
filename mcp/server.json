@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.GeunwooH/korea-2027-support-data",
   "title": "Korea 2027 Support Data",
-  "description": "Free sample rows of Korea 2027 grants, startup deadlines and youth policies, plus full-file links",
-  "version": "1.0.1",
+  "description": "Free samples: Korea 2027 grants, startup deadlines, youth policies, payroll rates + full-file links",
+  "version": "1.1.0",
   "repository": {
     "url": "https://github.com/GeunwooH/korea-2027-support-data",
     "source": "github",
@@ -13,8 +13,8 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/GeunwooH/korea-2027-support-data/releases/download/mcp-v1.0.1/korea-2027-support-data.mcpb",
-      "fileSha256": "7172f2d4b2ba6ea3a8489f7fb2fadd91f6c71b160b36eea72af136e420ee0b57",
+      "identifier": "https://github.com/GeunwooH/korea-2027-support-data/releases/download/mcp-v1.1.0/korea-2027-support-data.mcpb",
+      "fileSha256": "ead5c4c10701a12dc71fc6b65f3f42656b3785153d502663c792dc5d3771644f",
       "transport": {
         "type": "stdio"
       }
