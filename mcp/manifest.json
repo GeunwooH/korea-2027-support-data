@@ -2,8 +2,8 @@
   "manifest_version": "0.3",
   "name": "korea-2027-support-data",
   "display_name": "Korea 2027 Support Data",
-  "version": "1.0.0",
-  "description": "Free sample rows of Korea 2027 support programs, startup deadlines and youth policies, with links to the full files.",
+  "version": "1.0.1",
+  "description": "Free sample rows of Korea 2027 grants, startup deadlines and youth policies, plus full-file links",
   "long_description": "Three datasets compiled from official Korean portals (bizinfo.go.kr, k-startup.go.kr, youthcenter.go.kr) in Korean and English: 139 government support notices, 103 startup-support deadlines (.ics), 720/255 youth policies. Tools list the datasets with row counts and columns, return the free sample rows with a keyword filter, and show how to buy the full file on WURK (account-less x402 USDC checkout for AI agents). The server never pays or signs anything.",
   "author": {
     "name": "GeunwooH",

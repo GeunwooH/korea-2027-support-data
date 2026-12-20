@@ -4,7 +4,7 @@
 'use strict';
 
 const BASE = 'https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/';
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 let catalogCache = null;
 
 async function getText(url) {
