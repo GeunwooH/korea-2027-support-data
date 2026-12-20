@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.GeunwooH/korea-2027-support-data",
+  "title": "Korea 2027 Support Data",
+  "description": "Free sample rows of Korea 2027 support programs, startup deadlines and youth policies, with links to the full files.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/GeunwooH/korea-2027-support-data",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "websiteUrl": "https://github.com/GeunwooH/korea-2027-support-data",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/GeunwooH/korea-2027-support-data/releases/download/mcp-v1.0.0/korea-2027-support-data.mcpb",
+      "fileSha256": "9edcf9a521545389b6d920cc07d5f737cd55104e586d2881e2332284a9bae1f0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

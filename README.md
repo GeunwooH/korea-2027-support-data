@@ -44,6 +44,11 @@ The full spreadsheets (Excel with a how-to sheet and filters, plus CSV) are sold
 - Youth policies, Korean, 720 policies: https://wurk.fun/store/45fafa24-61cf-44f3-9909-0c40120829ad
 - Youth policies, English, 255 policies: https://wurk.fun/store/7542d842-b9be-43e0-aab2-95a9ada3bc7d
 
+## For AI agents
+
+- Machine-readable catalog (row counts, columns, formats, data date, license, sample and buy URLs): [`catalog.json`](catalog.json), also served at https://geunwooh.github.io/korea-2027-support-data/catalog.json
+- MCP server with `list_datasets`, `get_sample` and `how_to_buy` tools: [`mcp/`](mcp/)
+
 AI agents can buy without a WURK account through x402: `POST https://api.wurk.fun/store/purchase` with `{"productId": "<id from the link>", "network": "base", "idempotencyKey": "<your key>"}`, then pay the returned USDC quote.
 
 ## How the data was built

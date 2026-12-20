@@ -1,0 +1,16 @@
+{
+  "name": "korea-2027-support-data-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free sample rows of Korea 2027 support programs, startup deadlines and youth policies, with links to the full files.",
+  "mcpName": "io.github.GeunwooH/korea-2027-support-data",
+  "type": "commonjs",
+  "main": "server/index.js",
+  "bin": {
+    "korea-2027-support-data-mcp": "server/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

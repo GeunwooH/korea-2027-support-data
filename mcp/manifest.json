@@ -1,0 +1,59 @@
+{
+  "manifest_version": "0.3",
+  "name": "korea-2027-support-data",
+  "display_name": "Korea 2027 Support Data",
+  "version": "1.0.0",
+  "description": "Free sample rows of Korea 2027 support programs, startup deadlines and youth policies, with links to the full files.",
+  "long_description": "Three datasets compiled from official Korean portals (bizinfo.go.kr, k-startup.go.kr, youthcenter.go.kr) in Korean and English: 139 government support notices, 103 startup-support deadlines (.ics), 720/255 youth policies. Tools list the datasets with row counts and columns, return the free sample rows with a keyword filter, and show how to buy the full file on WURK (account-less x402 USDC checkout for AI agents). The server never pays or signs anything.",
+  "author": {
+    "name": "GeunwooH",
+    "url": "https://github.com/GeunwooH"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GeunwooH/korea-2027-support-data.git"
+  },
+  "homepage": "https://github.com/GeunwooH/korea-2027-support-data",
+  "support": "https://github.com/GeunwooH/korea-2027-support-data/issues",
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "list_datasets",
+      "description": "List datasets with rows, columns, formats, source, date, license, sample and buy URLs"
+    },
+    {
+      "name": "get_sample",
+      "description": "Return free sample rows of one dataset, optional keyword filter"
+    },
+    {
+      "name": "how_to_buy",
+      "description": "Show the WURK x402 purchase request for the full file (does not pay)"
+    }
+  ],
+  "keywords": [
+    "korea",
+    "government",
+    "grants",
+    "startup",
+    "youth",
+    "dataset",
+    "csv",
+    "ics",
+    "x402"
+  ],
+  "compatibility": {
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}

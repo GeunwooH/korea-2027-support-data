@@ -1,0 +1,250 @@
+{
+ "name": "korea-2027-support-data",
+ "description": "Korea 2027 government support programs, startup-support deadlines and youth (청년) policies, compiled from official portals. Free sample rows here; full files sold on WURK with account-less x402 USDC checkout for AI agents.",
+ "updated": "2026-12-20",
+ "seller": "https://wurk.fun",
+ "purchase": {
+  "method": "POST",
+  "url": "https://api.wurk.fun/store/purchase",
+  "body": {
+   "productId": "<productId>",
+   "network": "base or solana",
+   "idempotencyKey": "<your key>"
+  },
+  "protocol": "x402",
+  "asset": "USDC",
+  "accountRequired": false,
+  "docs": "https://api.wurk.fun/references/store.md"
+ },
+ "mcpServer": "https://github.com/GeunwooH/korea-2027-support-data/tree/main/mcp",
+ "datasets": [
+  {
+   "productId": "7542d842-b9be-43e0-aab2-95a9ada3bc7d",
+   "dataset": "youth-policies-en",
+   "language": "en",
+   "formats": [
+    "xlsx",
+    "csv"
+   ],
+   "rows": 255,
+   "calendarEvents": null,
+   "columns": [
+    "Scope",
+    "Policy (English)",
+    "Policy (Korean original)",
+    "Field",
+    "Region",
+    "Age",
+    "Application status",
+    "Applications open",
+    "Applications close",
+    "Program start",
+    "Program end",
+    "Summary",
+    "What is supported",
+    "How to apply",
+    "Ministry / local government",
+    "Youth Center page (Korean)",
+    "Application link",
+    "Reference link"
+   ],
+   "source": "youthcenter.go.kr (온통청년)",
+   "dataAsOf": "2026-12-20",
+   "license": "Buyer may use the full file for personal and commercial work, including AI/RAG grounding and internal tools; do not resell or republish the full file as-is. Free samples: CC BY 4.0.",
+   "sampleUrls": [
+    "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/youth-policies-en-sample.csv"
+   ],
+   "buyUrl": "https://wurk.fun/store/7542d842-b9be-43e0-aab2-95a9ada3bc7d",
+   "productApi": "https://api.wurk.fun/store/products/7542d842-b9be-43e0-aab2-95a9ada3bc7d"
+  },
+  {
+   "productId": "45fafa24-61cf-44f3-9909-0c40120829ad",
+   "dataset": "youth-policies-ko",
+   "language": "ko",
+   "formats": [
+    "xlsx",
+    "csv"
+   ],
+   "rows": 720,
+   "calendarEvents": null,
+   "columns": [
+    "범위",
+    "정책명",
+    "대분류",
+    "중분류",
+    "지역",
+    "연령",
+    "신청상태",
+    "신청 시작",
+    "신청 마감",
+    "사업 시작",
+    "사업 종료",
+    "정책 요약",
+    "지원 내용(발췌)",
+    "신청 방법(발췌)",
+    "주관기관",
+    "운영기관",
+    "키워드",
+    "온통청년 상세",
+    "신청 링크",
+    "참고 링크"
+   ],
+   "source": "youthcenter.go.kr (온통청년)",
+   "dataAsOf": "2026-12-20",
+   "license": "Buyer may use the full file for personal and commercial work, including AI/RAG grounding and internal tools; do not resell or republish the full file as-is. Free samples: CC BY 4.0.",
+   "sampleUrls": [
+    "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/youth-policies-ko-sample.csv"
+   ],
+   "buyUrl": "https://wurk.fun/store/45fafa24-61cf-44f3-9909-0c40120829ad",
+   "productApi": "https://api.wurk.fun/store/products/45fafa24-61cf-44f3-9909-0c40120829ad"
+  },
+  {
+   "productId": "4af7215d-f408-44b7-bb22-eeeb76ca75ff",
+   "dataset": "support-programs-en",
+   "language": "en",
+   "formats": [
+    "xlsx",
+    "csv"
+   ],
+   "rows": 139,
+   "calendarEvents": null,
+   "columns": [
+    "Deadline",
+    "Days left",
+    "Opens",
+    "Application period (original)",
+    "Field",
+    "Notice title (English)",
+    "Notice title (Korean original)",
+    "Ministry / local government",
+    "Implementing agency",
+    "Who can apply (summary)",
+    "What is supported (summary)",
+    "Contact (Korean)",
+    "bizinfo.go.kr link",
+    "Original source link"
+   ],
+   "source": "bizinfo.go.kr (기업마당)",
+   "dataAsOf": "2026-12-20",
+   "license": "Buyer may use the full file for personal and commercial work, including AI/RAG grounding and internal tools; do not resell or republish the full file as-is. Free samples: CC BY 4.0.",
+   "sampleUrls": [
+    "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/support-programs-en-sample.csv"
+   ],
+   "buyUrl": "https://wurk.fun/store/4af7215d-f408-44b7-bb22-eeeb76ca75ff",
+   "productApi": "https://api.wurk.fun/store/products/4af7215d-f408-44b7-bb22-eeeb76ca75ff"
+  },
+  {
+   "productId": "d1f108f9-84f5-4d62-bb5b-22271c30714c",
+   "dataset": "support-programs-ko",
+   "language": "ko",
+   "formats": [
+    "xlsx",
+    "csv"
+   ],
+   "rows": 139,
+   "calendarEvents": null,
+   "columns": [
+    "마감일",
+    "시작일",
+    "신청기간(원문)",
+    "분야",
+    "공고명",
+    "소관부처·지자체",
+    "수행기관",
+    "지원대상(요약)",
+    "지원내용(요약)",
+    "신청방법",
+    "문의처",
+    "기업마당 등록일",
+    "기업마당 조회수",
+    "기업마당 공고 링크",
+    "원 공고(출처) 링크"
+   ],
+   "source": "bizinfo.go.kr (기업마당)",
+   "dataAsOf": "2026-12-20",
+   "license": "Buyer may use the full file for personal and commercial work, including AI/RAG grounding and internal tools; do not resell or republish the full file as-is. Free samples: CC BY 4.0.",
+   "sampleUrls": [
+    "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/support-programs-ko-sample.csv"
+   ],
+   "buyUrl": "https://wurk.fun/store/d1f108f9-84f5-4d62-bb5b-22271c30714c",
+   "productApi": "https://api.wurk.fun/store/products/d1f108f9-84f5-4d62-bb5b-22271c30714c"
+  },
+  {
+   "productId": "1ee2b314-f287-4018-845e-737cf2b73bec",
+   "dataset": "startup-deadlines-en",
+   "language": "en",
+   "formats": [
+    "ics",
+    "xlsx",
+    "csv"
+   ],
+   "rows": 103,
+   "calendarEvents": 103,
+   "columns": [
+    "Deadline",
+    "Days left",
+    "2027",
+    "Notice (English)",
+    "Notice (Korean original)",
+    "Source",
+    "Support field",
+    "Organizing agency",
+    "Opens",
+    "Region",
+    "Age",
+    "Company stage",
+    "Who can apply (summary)",
+    "Contact",
+    "Official notice"
+   ],
+   "source": "k-startup.go.kr + bizinfo.go.kr",
+   "dataAsOf": "2026-12-20",
+   "license": "Buyer may use the full file for personal and commercial work, including AI/RAG grounding and internal tools; do not resell or republish the full file as-is. Free samples: CC BY 4.0.",
+   "sampleUrls": [
+    "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/startup-deadlines-en-sample.csv",
+    "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/startup-deadlines-sample-5events.ics"
+   ],
+   "buyUrl": "https://wurk.fun/store/1ee2b314-f287-4018-845e-737cf2b73bec",
+   "productApi": "https://api.wurk.fun/store/products/1ee2b314-f287-4018-845e-737cf2b73bec"
+  },
+  {
+   "productId": "acb1865b-2333-4bcd-9422-bc46c6be0845",
+   "dataset": "startup-deadlines-ko",
+   "language": "ko",
+   "formats": [
+    "ics",
+    "xlsx",
+    "csv"
+   ],
+   "rows": 103,
+   "calendarEvents": 103,
+   "columns": [
+    "마감일",
+    "남은 일수",
+    "2027",
+    "공고명",
+    "출처",
+    "지원분야",
+    "기관구분",
+    "주관기관",
+    "사업명",
+    "접수 시작",
+    "지역",
+    "대상연령",
+    "창업업력",
+    "신청대상(발췌)",
+    "문의",
+    "공고 원문"
+   ],
+   "source": "k-startup.go.kr + bizinfo.go.kr",
+   "dataAsOf": "2026-12-20",
+   "license": "Buyer may use the full file for personal and commercial work, including AI/RAG grounding and internal tools; do not resell or republish the full file as-is. Free samples: CC BY 4.0.",
+   "sampleUrls": [
+    "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/startup-deadlines-ko-sample.csv",
+    "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/startup-deadlines-sample-5events.ics"
+   ],
+   "buyUrl": "https://wurk.fun/store/acb1865b-2333-4bcd-9422-bc46c6be0845",
+   "productApi": "https://api.wurk.fun/store/products/acb1865b-2333-4bcd-9422-bc46c6be0845"
+  }
+ ]
+}
