@@ -4,7 +4,7 @@
 'use strict';
 
 const BASE = 'https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/';
-const VERSION = '1.1.0';
+const VERSION = '1.2.0';
 let catalogCache = null;
 
 async function getText(url) {
@@ -56,14 +56,14 @@ async function findDataset(name) {
 
 const DATASET_ARG = {
   type: 'string',
-  enum: ['support-programs-en', 'support-programs-ko', 'startup-deadlines-en', 'startup-deadlines-ko', 'youth-policies-en', 'youth-policies-ko', 'payroll-rates-2027'],
-  description: 'Dataset id. -en = English with Korean original kept, -ko = Korean; payroll-rates-2027 = 2027 minimum wage and 4대보험 rates (Korean + English labels).',
+  enum: ['support-programs-en', 'support-programs-ko', 'startup-deadlines-en', 'startup-deadlines-ko', 'youth-policies-en', 'youth-policies-ko', 'payroll-rates-2027', 'tax-deadlines-2027-en'],
+  description: 'Dataset id. -en = English with Korean original kept, -ko = Korean; payroll-rates-2027 = 2027 minimum wage and 4대보험 rates (Korean + English labels); tax-deadlines-2027-en = 2027 tax & social-insurance due dates, holiday-adjusted (English).',
 };
 
 const TOOLS = [
   {
     name: 'list_datasets',
-    description: 'List the Korea 2027 datasets (support programs, startup deadlines, youth policies, payroll rates): row counts, columns, formats, source portal, data date, license, free sample URLs and the WURK product that sells the full file.',
+    description: 'List the Korea 2027 datasets (support programs, startup deadlines, youth policies, payroll rates, tax deadline calendar): row counts, columns, formats, source portal, data date, license, free sample URLs and the WURK product that sells the full file.',
     inputSchema: { type: 'object', properties: {}, additionalProperties: false },
   },
   {

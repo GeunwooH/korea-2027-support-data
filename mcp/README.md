@@ -10,7 +10,7 @@ A small MCP server (stdio, Node 18+, no dependencies) that lets an AI agent look
 | `get_sample` | The free sample rows (5-15) of one dataset as JSON, with an optional keyword filter (`"housing"`, `"창업"`) |
 | `how_to_buy` | The live WURK price and the account-less x402 purchase request for the full file. The server never pays or signs anything. |
 
-Dataset ids: `support-programs-en`, `support-programs-ko`, `startup-deadlines-en`, `startup-deadlines-ko`, `youth-policies-en`, `youth-policies-ko`, `payroll-rates-2027` (2027 minimum wage and 4대보험 rates with status and official links).
+Dataset ids: `support-programs-en`, `support-programs-ko`, `startup-deadlines-en`, `startup-deadlines-ko`, `youth-policies-en`, `youth-policies-ko`, `payroll-rates-2027` (2027 minimum wage and 4대보험 rates with status and official links), `tax-deadlines-2027-en` (2027 tax & social-insurance due dates moved past weekends and holidays, English, with a 5-event `.ics` sample).
 
 ## Install
 

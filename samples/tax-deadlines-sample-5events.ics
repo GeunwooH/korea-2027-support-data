@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seoul-dori//korea-2027-tax-deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Korea 2027 tax & social-insurance deadlines
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:kr2027-tax-000-2027-01-11@seoul-dori
+DTSTAMP:20261220T104115Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Due: Withholding income tax for Dec 2026 pay + local income tax
+DESCRIPTION:원천세 신고·납부 + 지방소득세 특별징수분\nWho
+ : Employers paying wages\, fees or other withheld income\nRule: 10th of th
+ e month after withholding\nMoved: 2027-01-10 is Sunday -> next working day
+ \nLegal basis: 소득세법 제128조①\; 지방세법 제103조의13②\
+ nSource: https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84
+ %B8%EB%B2%95/%EC%A0%9C128%EC%A1%B0\nNote: Semi-annual filers (approved sma
+ ll employers) use the January/July rows instead.
+CATEGORIES:Payroll tax (monthly)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:In 3 days: Withholding income tax for Dec 2026 pay + local inco
+ me tax
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kr2027-tax-001-2027-01-11@seoul-dori
+DTSTAMP:20261220T104115Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Due: Withholding tax\, Jul-Dec 2026 (semi-annual filers)
+DESCRIPTION:원천세 반기납부 (하반기분)\nWho: Small employers app
+ roved for semi-annual payment\nRule: 10th of the month after the half-year
+ \nMoved: 2027-01-10 is Sunday -> next working day\nLegal basis: 소득세
+ 법 제128조②\nSource: https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%
+ 8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%A0%9C128%EC%A1%B0
+CATEGORIES:Payroll tax (semi-annual)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:In 3 days: Withholding tax\, Jul-Dec 2026 (semi-annual filers)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kr2027-tax-002-2027-01-11@seoul-dori
+DTSTAMP:20261220T104115Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Due: 4 major insurances premiums for Dec 2026
+DESCRIPTION:4대보험료 납부 (국민연금·건강·장기요양·고
+ 용·산재)\nWho: Employers with insured staff\nRule: 10th of the followi
+ ng month\nMoved: 2027-01-10 is Sunday -> next working day\nLegal basis: 
+ 국민연금법 제89조\; 국민건강보험법 제78조\; 보험료징
+ 수법 제16조의7\nSource: https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%
+ B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%B2%95/%EC%A0%9C78%EC
+ %A1%B0\nNote: Collected together by NHIS (건강보험공단) on one bill.
+CATEGORIES:Social insurance (monthly)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:In 3 days: 4 major insurances premiums for Dec 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kr2027-tax-003-2027-01-25@seoul-dori
+DTSTAMP:20261220T104115Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Due: VAT final return\, 2nd period 2026 (Jul-Dec)
+DESCRIPTION:부가가치세 2기 확정신고·납부\nWho: VAT-registered 
+ businesses\nRule: 25 days after the period ends\nLegal basis: 부가가치
+ 세법 제49조①\nSource: https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%B
+ 6%80%EA%B0%80%EA%B0%80%EC%B9%98%EC%84%B8%EB%B2%95/%EC%A0%9C49%EC%A1%B0\nNo
+ te: Simplified taxpayers (간이과세자) file their annual 2026 return b
+ y this date too.
+CATEGORIES:VAT
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:In 3 days: VAT final return\, 2nd period 2026 (Jul-Dec)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kr2027-tax-004-2027-02-01@seoul-dori
+DTSTAMP:20261220T104115Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Due: Simplified payment statement for Dec 2026 (wages\, business in
+ come\, etc.)
+DESCRIPTION:간이지급명세서 제출\nWho: Payers of employment / busin
+ ess / some other income\nRule: Last day of the following month\nMoved: 202
+ 7-01-31 is Sunday -> next working day\nLegal basis: 소득세법 제164조
+ 의3①\nSource: https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%
+ 9D%EC%84%B8%EB%B2%95/%EC%A0%9C164%EC%A1%B0%EC%9D%983
+CATEGORIES:Payroll tax (monthly)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:In 3 days: Simplified payment statement for Dec 2026 (wages\, b
+ usiness income\, etc.)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

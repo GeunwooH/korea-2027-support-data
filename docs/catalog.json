@@ -1,6 +1,6 @@
 {
  "name": "korea-2027-support-data",
- "description": "Korea 2027 government support programs, startup-support deadlines, youth (청년) policies and minimum wage / social-insurance (4대보험) payroll rates, compiled from official sources. Free sample rows here; full files sold on WURK with account-less x402 USDC checkout for AI agents.",
+ "description": "Korea 2027 government support programs, startup-support deadlines, youth (청년) policies minimum wage / social-insurance (4대보험) payroll rates and a holiday-adjusted 2027 tax & social-insurance deadline calendar in English, compiled from official sources. Free sample rows here; full files sold on WURK with account-less x402 USDC checkout for AI agents.",
  "updated": "2026-12-20",
  "seller": "https://wurk.fun",
  "purchase": {
@@ -278,6 +278,42 @@
    ],
    "buyUrl": "https://wurk.fun/store/cce48ba0-827b-4f7d-90d2-c81ebacf0192",
    "productApi": "https://api.wurk.fun/store/products/cce48ba0-827b-4f7d-90d2-c81ebacf0192"
+  },
+  {
+   "productId": "1f27972a-7706-4349-87e4-704b3f8e466b",
+   "dataset": "tax-deadlines-2027-en",
+   "language": "en",
+   "formats": [
+    "ics",
+    "xlsx",
+    "csv"
+   ],
+   "rows": 54,
+   "calendarEvents": 78,
+   "columns": [
+    "due_date",
+    "weekday",
+    "category",
+    "task",
+    "task_ko",
+    "who",
+    "rule",
+    "statutory_date",
+    "moved",
+    "legal_basis",
+    "source_url",
+    "roll_rule_url",
+    "notes"
+   ],
+   "source": "law.go.kr (국가법령정보센터: 소득세법, 부가가치세법, 법인세법, 지방세법, 국세기본법 제5조), kasa.go.kr (우주항공청 2027년 월력요항)",
+   "dataAsOf": "2026-12-20",
+   "license": "Buyer may use the full file for personal and commercial work, including AI/RAG grounding and internal tools; do not resell or republish the full file as-is. Free samples: CC BY 4.0.",
+   "sampleUrls": [
+    "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/tax-deadlines-en-sample.csv",
+    "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/tax-deadlines-sample-5events.ics"
+   ],
+   "buyUrl": "https://wurk.fun/store/1f27972a-7706-4349-87e4-704b3f8e466b",
+   "productApi": "https://api.wurk.fun/store/products/1f27972a-7706-4349-87e4-704b3f8e466b"
   }
  ]
 }

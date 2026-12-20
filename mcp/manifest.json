@@ -2,9 +2,9 @@
   "manifest_version": "0.3",
   "name": "korea-2027-support-data",
   "display_name": "Korea 2027 Support Data",
-  "version": "1.1.0",
-  "description": "Free samples: Korea 2027 grants, startup deadlines, youth policies, payroll rates + full-file links",
-  "long_description": "Four datasets compiled from official Korean government sources in Korean and English: 139 government support notices (bizinfo.go.kr), 103 startup-support deadlines (.ics, k-startup.go.kr), 720/255 youth policies (youthcenter.go.kr), and the 2027 minimum wage and social-insurance (4대보험) rates with status and official links (moel.go.kr, mohw.go.kr, nps.or.kr). Tools list the datasets with row counts and columns, return the free sample rows with a keyword filter, and show how to buy the full file on WURK (account-less x402 USDC checkout for AI agents). The server never pays or signs anything.",
+  "version": "1.2.0",
+  "description": "Free samples: Korea 2027 grants, deadlines, youth policies, payroll rates, tax calendar + buy links",
+  "long_description": "Five datasets compiled from official Korean government sources in Korean and English: 139 government support notices (bizinfo.go.kr), 103 startup-support deadlines (.ics, k-startup.go.kr), 720/255 youth policies (youthcenter.go.kr), and the 2027 minimum wage and social-insurance (4대보험) rates with status and official links (moel.go.kr, mohw.go.kr, nps.or.kr), and a 2027 tax & social-insurance deadline calendar in English (.ics, 54 due dates moved past weekends and 2027 holidays per the statutes on law.go.kr). Tools list the datasets with row counts and columns, return the free sample rows with a keyword filter, and show how to buy the full file on WURK (account-less x402 USDC checkout for AI agents). The server never pays or signs anything.",
   "author": {
     "name": "GeunwooH",
     "url": "https://github.com/GeunwooH"
@@ -51,7 +51,8 @@
     "ics",
     "x402",
     "payroll",
-    "minimum-wage"
+    "minimum-wage",
+    "tax-calendar"
   ],
   "compatibility": {
     "runtimes": {
