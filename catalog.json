@@ -1,7 +1,7 @@
 {
  "name": "korea-2027-support-data",
  "description": "Korea 2027 government support programs, startup-support deadlines, youth (청년) policies minimum wage / social-insurance (4대보험) payroll rates and a holiday-adjusted 2027 tax & social-insurance deadline calendar in English, compiled from official sources. Free sample rows here; full files sold on WURK with account-less x402 USDC checkout for AI agents.",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "seller": "https://wurk.fun",
  "purchase": {
   "method": "POST",
@@ -106,7 +106,7 @@
     "xlsx",
     "csv"
    ],
-   "rows": 139,
+   "rows": 138,
    "calendarEvents": null,
    "columns": [
     "Deadline",
@@ -125,7 +125,7 @@
     "Original source link"
    ],
    "source": "bizinfo.go.kr (기업마당)",
-   "dataAsOf": "2026-12-20",
+   "dataAsOf": "2026-12-21",
    "license": "Buyer may use the full file for personal and commercial work, including AI/RAG grounding and internal tools; do not resell or republish the full file as-is. Free samples: CC BY 4.0.",
    "sampleUrls": [
     "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/support-programs-en-sample.csv"
@@ -141,7 +141,7 @@
     "xlsx",
     "csv"
    ],
-   "rows": 139,
+   "rows": 138,
    "calendarEvents": null,
    "columns": [
     "마감일",
@@ -161,7 +161,7 @@
     "원 공고(출처) 링크"
    ],
    "source": "bizinfo.go.kr (기업마당)",
-   "dataAsOf": "2026-12-20",
+   "dataAsOf": "2026-12-21",
    "license": "Buyer may use the full file for personal and commercial work, including AI/RAG grounding and internal tools; do not resell or republish the full file as-is. Free samples: CC BY 4.0.",
    "sampleUrls": [
     "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/support-programs-ko-sample.csv"
@@ -178,8 +178,8 @@
     "xlsx",
     "csv"
    ],
-   "rows": 103,
-   "calendarEvents": 103,
+   "rows": 102,
+   "calendarEvents": 102,
    "columns": [
     "Deadline",
     "Days left",
@@ -198,7 +198,7 @@
     "Official notice"
    ],
    "source": "k-startup.go.kr + bizinfo.go.kr",
-   "dataAsOf": "2026-12-20",
+   "dataAsOf": "2026-12-21",
    "license": "Buyer may use the full file for personal and commercial work, including AI/RAG grounding and internal tools; do not resell or republish the full file as-is. Free samples: CC BY 4.0.",
    "sampleUrls": [
     "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/startup-deadlines-en-sample.csv",
@@ -216,8 +216,8 @@
     "xlsx",
     "csv"
    ],
-   "rows": 103,
-   "calendarEvents": 103,
+   "rows": 102,
+   "calendarEvents": 102,
    "columns": [
     "마감일",
     "남은 일수",
@@ -237,7 +237,7 @@
     "공고 원문"
    ],
    "source": "k-startup.go.kr + bizinfo.go.kr",
-   "dataAsOf": "2026-12-20",
+   "dataAsOf": "2026-12-21",
    "license": "Buyer may use the full file for personal and commercial work, including AI/RAG grounding and internal tools; do not resell or republish the full file as-is. Free samples: CC BY 4.0.",
    "sampleUrls": [
     "https://raw.githubusercontent.com/GeunwooH/korea-2027-support-data/main/samples/startup-deadlines-ko-sample.csv",
